@@ -11,7 +11,7 @@ Darwin gère le compte Instagram de sa mère. Ce fichier = tout ce que ChatGPT s
 Les dates = quand l'info a été donnée, pas forcément quand c'est arrivé.
 
 ## Objectif
-- Objectif de Darwin (17/12/2026) : faire gagner 5 000 €/mois à sa mère d'ici mi-mars 2027. Devise à confirmer (elle vend en CAD).
+- Objectif de Darwin (17/12/2026) : faire gagner 5 000 €/mois à sa mère d'ici mi-mars 2027. En euros (confirmé le 17/12/2026), soit environ 7 300 CAD
 - Plan du 21/06/2026 (ancien) : 2 000 CAD sur 30-90 jours, 3 500 CAD à 6 mois, 5 000 CAD à 12 mois (périodicité non précisée). 10 clients directs à 3 mois, 20 à 6 mois, 30 à 12 mois. Aucune confirmation que ces objectifs ont été atteints.
 - Point de départ connu : environ 2 000 CAD de revenus MLM sur un an (pas un bénéfice net).
 

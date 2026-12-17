@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Coach Mireille · Fiche positionnement</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<script src="rough.js"></script>
+<style>
+  @page { size:A4; margin:0; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  :root { --ink:#0B0B0B; --char:#232323; --mut:#6b6b6b; --gold:#2563EB; --goldt:#1D4ED8; --card:#F6F5F2; --line:#E7E4DD; --red:#C2453B; }
+  body { font-family:Inter, -apple-system, sans-serif; color:var(--ink); background:#fff; }
+  .page { width:794px; height:1123px; padding:46px 52px 38px; position:relative; overflow:hidden; page-break-after:always; }
+  .page:last-child { page-break-after:auto; }
+  .brand { display:flex; align-items:center; gap:9px; font-family:Montserrat, sans-serif; font-size:10px; font-weight:700; letter-spacing:.26em; color:var(--goldt); }
+  .brand img { width:22px; height:22px; }
+  .brand span.r { margin-left:auto; color:var(--mut); letter-spacing:.12em; font-weight:600; }
+  h1 { font-size:40px; font-weight:800; letter-spacing:-.035em; line-height:1.02; margin-top:20px; }
+  .lead { font-size:16px; color:var(--mut); margin-top:8px; }
+  h2 { font-size:12px; font-weight:800; letter-spacing:.16em; margin:13px 0 7px; }
+  .t { display:inline-block; font-size:9px; font-weight:700; letter-spacing:.06em; border-radius:99px; padding:2px 7px; vertical-align:2px; margin-left:6px; white-space:nowrap; }
+  .t.c { background:#ECECEC; color:var(--char); }
+  .t.p { background:#EFF4FF; color:var(--goldt); }
+  .t.r { background:#FBE7E4; color:var(--red); }
+  .t.v { background:#EEF0F3; color:#56606e; }
+  .phrase { border-left:3px solid var(--gold); padding:4px 0 4px 14px; font-size:15px; line-height:1.45; margin-bottom:9px; }
+  .phrase b { font-size:11px; color:var(--goldt); letter-spacing:.1em; margin-right:6px; }
+  .tiles { display:grid; grid-template-columns:repeat(3, 1fr); gap:9px; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+  .tile .k { font-size:10px; font-weight:700; letter-spacing:.14em; color:var(--mut); }
+  .tile .v { font-size:19px; font-weight:800; letter-spacing:-.02em; margin-top:5px; }
+  .eq { margin-top:12px; background:var(--ink); color:#fff; border-radius:16px; padding:13px 20px; }
+  .eq .f { font-size:22px; font-weight:800; letter-spacing:-.02em; white-space:nowrap; }
+  .eq .f em { font-style:normal; color:var(--gold); }
+  .eq p { font-size:12.5px; color:#cfcfcf; line-height:1.4; margin-top:4px; }
+  svg.sk { display:block; width:100%; height:128px; margin-top:6px; font-family:Kalam, cursive; }
+  .meth { display:grid; grid-template-columns:repeat(3, 1fr); gap:9px; }
+  .meth div { border:1.5px solid var(--gold); border-radius:14px; padding:11px 13px; background:#F5F8FF; }
+  .meth b { font-size:16px; display:block; }
+  .meth span { font-size:12px; color:#3d3d3d; line-height:1.4; display:block; margin-top:3px; }
+  table.vs { width:100%; border-collapse:collapse; font-size:12.5px; }
+  table.vs th { text-align:left; font-size:10px; letter-spacing:.14em; color:var(--mut); padding:0 10px 6px 0; }
+  table.vs td { padding:6px 10px 6px 0; border-top:1px solid var(--line); vertical-align:top; line-height:1.35; }
+  table.vs td.bad { color:var(--mut); text-decoration:line-through; text-decoration-color:rgba(194,69,59,.55); width:50%; }
+  table.vs td.good { font-weight:600; }
+  .quote { font-family:Kalam, cursive; font-size:19px; color:var(--char); text-align:center; margin-top:12px; }
+  .quote small { display:block; font-family:Inter, sans-serif; font-size:10.5px; color:var(--mut); margin-top:2px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:12px 22px; }
+  .flow { column-count:2; column-gap:22px; margin-top:11px; }
+  .flow > div { break-inside:avoid; margin-bottom:9px; }
+  .flow h3 { margin-top:0; }
+  .f2 h3 { font-size:11px; font-weight:800; letter-spacing:.12em; margin-bottom:5px; }
+  .f2 p, .f2 li { font-size:11.3px; line-height:1.36; color:#262626; }
+  .f2 ul { padding-left:15px; }
+  .f2 li { margin-bottom:2px; }
+  .box { border:1px solid var(--line); background:var(--card); border-radius:14px; padding:12px 14px; }
+  .tip { border:1.5px dashed var(--gold); border-radius:14px; padding:9px 13px; font-size:11.5px; line-height:1.45; }
+  .tip b { color:var(--goldt); letter-spacing:.1em; font-size:10.5px; display:block; margin-bottom:3px; }
+  .sum { background:var(--ink); color:#fff; border-radius:16px; padding:14px 18px; }
+  .sum b.h { color:var(--gold); font-size:10.5px; letter-spacing:.16em; display:block; margin-bottom:6px; }
+  .sum p { font-size:11.8px; line-height:1.45; color:#e6e6e6; }
+  .foot { position:absolute; left:52px; right:52px; bottom:24px; display:flex; justify-content:space-between; font-size:10px; color:var(--mut); }
+</style>
+<body>
+<div class="page">
+  <div class="brand">MOBILITÉ TROPICALE · COACH MIREILLE<span class="r">V1 · 17/12/2026 · LE POSITIONNEUR</span></div>
+  <h1>Changer d’assiette.<br>Pas de vie.</h1>
+  <p class="lead">Le positionnement de Coach Mireille. Les agents le lisent avant de travailler.</p>
+
+  <h2>SA PHRASE <span class="t p">PROPOSÉ · A OU B</span> <span class="t v">RELECTURE SANTÉ</span></h2>
+  <div class="phrase"><b>A</b>J’aide les femmes actives de 45 à 65&nbsp;ans à reprendre leurs activités en changeant leur assiette, sans régime ni privation, grâce à la méthode SOL.</div>
+  <div class="phrase" style="font-size:12.5px"><b>B</b>J’aide les femmes de 45 à 65&nbsp;ans qui ont tout donné à leur travail à reprendre leurs activités en changeant leur assiette, sans régime ni privation, en complément de leur suivi médical, grâce à la méthode SOL.</div>
+
+  <div class="tiles" style="margin-top:10px">
+    <div class="tile"><div class="k">SON MOT <span class="t c">VALIDÉ</span></div><div class="v">« Assiette »</div></div>
+    <div class="tile"><div class="k">SON ENNEMI <span class="t c">VALIDÉ</span></div><div class="v" style="font-size:16px">« Apprendre à vivre avec la douleur »</div></div>
+    <div class="tile"><div class="k">SA CATÉGORIE <span class="t p">PROPOSÉ</span></div><div class="v" style="font-size:15px">nutrition anti&#8209;inflammatoire, version tropicale</div></div>
+  </div>
+
+  <div class="eq">
+    <div class="f">Une assiette qui aide = le bon aliment <em>×</em> au bon moment <span class="t p" style="vertical-align:4px">PROPOSÉ</span></div>
+    <p>On regarde la douleur sans jamais regarder l’assiette ni l’heure des repas. Alors on lui dit de vivre avec.</p>
+  </div>
+
+  <div style="font-size:9px;font-weight:700;letter-spacing:.06em;color:var(--goldt);margin-top:8px">AVANT / APRÈS · PROPOSÉ</div><svg class="sk" id="sk" viewBox="0 0 690 150"></svg>
+
+  <h2>LA MÉTHODE SOL <span class="t p">PROPOSÉ · À CONFIRMER PAR MIREILLE</span></h2>
+  <div class="meth">
+    <div><b>S · Structurer l’assiette</b><span>Quoi manger, et quand. Matin léger, midi consistant, soir très léger. Sans privation.</span></div>
+    <div><b>O · Optimiser la digestion</b><span>Bonnes associations, bonnes cuissons, assez d’eau. La digestion d’abord.</span></div>
+    <div><b>L · Libérer le corps</b><span>Bouger malgré la peur d’avoir mal. Le sommeil. Le stress.</span></div>
+  </div>
+
+  <h2>LA MAUVAISE FAÇON · LA BONNE <span class="t p">PROPOSÉ</span></h2>
+  <table class="vs">
+    <tr><th>CE QU’ELLE VIT AUJOURD’HUI</th><th>AVEC LA MÉTHODE SOL</th></tr>
+    <tr><td class="bad">On lui dit d’apprendre à vivre avec la douleur.</td><td class="good">On refait son historique pour voir où ça a commencé.</td></tr>
+    <tr><td class="bad">Elle enchaîne les régimes et se prive.</td><td class="good">Elle mange normalement : le bon aliment au bon moment.</td></tr>
+    <tr><td class="bad">Elle achète compléments et pommades au hasard.</td><td class="good">Elle comprend avant d’acheter. Un complément seulement si utile.</td></tr>
+    
+  </table>
+
+  <div class="quote">« S’adresser à tout le monde, c’est s’adresser à personne. »<small>Règle du Positionneur, d’après Seth Godin (« le plus petit marché viable »). 1 cliente, 1 offre, 1 plateforme.</small></div>
+  <div class="foot"><span>Étiquettes : VALIDÉ = choisi par Darwin · CLIENT = dit par Mireille · PROPOSÉ = à valider · À REMPLIR = manque · À VÉRIFIER = estimation</span><span>1/2</span></div>
+</div>
+
+<div class="page f2">
+  <div class="brand">MOBILITÉ TROPICALE · LA FICHE<span class="r">LUE PAR LES AGENTS</span></div>
+
+  <div class="cols" style="margin-top:14px">
+    <div class="box">
+      <h3>SA CLIENTE · « LA PILIÈRE » <span class="t c">VALIDÉ · PORTRAIT CLIENT</span> <span class="t p">SURNOM PROPOSÉ</span></h3>
+      <p>Elle a entre 45 et 65&nbsp;ans. Elle a porté son activité et sa famille à bout de bras, sans avoir appris à manger pour que son corps suive. Aujourd’hui ses articulations la freinent. Elle a déjà beaucoup dépensé, et elle a encore mal. On lui a dit d’apprendre à vivre avec.</p>
+    </div>
+    <div class="box">
+      <h3>CE QU’ELLE VEUT <span class="t c">CLIENT</span></h3>
+      <ul><li>Retrouver sa mobilité et son énergie.</li><li>Reprendre ses occupations, s’occuper des siens.</li><li>« Revivre comme avant », malgré l’âge.</li></ul>
+      <h3 style="margin-top:8px">PAS POUR ELLE <span class="t c">CLIENT</span></h3>
+      <ul><li>Celle qui cherche un miracle rapide.</li><li>Celle qui veut un protocole complet gratuit.</li><li>Celle qui veut arrêter son traitement.</li></ul>
+    </div>
+  </div>
+
+  <div class="flow">
+    <div>
+      <h3>CE QU’ELLE FERA SANS MIREILLE <span class="t c">CLIENT</span></h3>
+      <ul><li>Rien : antidouleurs et résignation.</li><li>Un régime de plus.</li><li>Compléments, graines et pommades au hasard.</li></ul>
+    </div>
+    <div>
+      <h3>SES MOTS EXACTS <span class="t r">À REMPLIR</span></h3>
+      <p>Aucun mot de cliente pour l’instant. À récolter : 10 vrais commentaires, DM ou messages WhatsApp.</p>
+    </div>
+    <div>
+      <h3>TEST DU MARCHÉ (HORMOZI) <span class="t v">À VÉRIFIER</span></h3>
+      <p>Douleur 5 · Argent 3 · Facile à trouver 3 · En croissance 4 = <b>15/20</b>. À vérifier sur ses 10 dernières clientes.</p>
+    </div>
+    <div>
+      <h3>CE QUI LA REND DIFFÉRENTE → ET ALORS ? <span class="t p">PROPOSÉ</span></h3>
+      <ul>
+        <li>Elle est passée par l’arthrose, clouée au lit à 34&nbsp;ans → <b>la cliente se sent comprise, pas jugée.</b></li>
+        <li>Plus de 20 recettes africaines et tropicales → <b>pas besoin de changer de cuisine pour tenir.</b></li>
+        <li>Pas de privation, tout part de son historique → <b>elle comprend son corps au lieu d’empiler les produits.</b></li>
+      </ul>
+    </div>
+    <div>
+      <h3>SON CLAIM <span class="t p">PROPOSÉ</span></h3>
+      <p>« La nutrition tropicale pensée pour les articulations des femmes qui ont tout donné au travail. »</p>
+    </div>
+    <div>
+      <h3>FOCUS 1-1-1 <span class="t c">VALIDÉ</span></h3>
+      <p>La Pilière · l’accompagnement 90&nbsp;jours · Instagram · 5&nbsp;000&nbsp;€ par mois.<br>Soit 5 à 8 nouvelles clientes par mois à 1&nbsp;000-1&nbsp;500&nbsp;CAD <span class="t v">À VÉRIFIER</span></p>
+    </div>
+    <div>
+      <h3>SON MESSAGE EN 3 PHRASES <span class="t p">PROPOSÉ</span></h3>
+      <p>Tu veux travailler, bouger et t’occuper des tiens comme avant. Beaucoup de femmes s’entendent dire d’apprendre à vivre avec la douleur, et les régimes n’y changent rien. Avec la méthode SOL, on structure ton assiette, on prend soin de ta digestion et on remet ton corps en mouvement, en 90&nbsp;jours, à côté de ton suivi médical.</p>
+    </div>
+    <div>
+      <h3>SA BIO INSTA <span class="t p">PROPOSÉ</span></h3>
+      <p style="white-space:nowrap;font-size:10.8px">Coach nutrition tropicale · passée par l’arthrose<br>J’aide les femmes actives 45+ à changer d’assiette sans se priver<br>DM ASSIETTE pour un appel</p>
+    </div>
+    <div>
+      <h3>SON TON <span class="t c">CLIENT</span></h3>
+      <p>Tu, pas vous. Chaleureuse, directe, jamais culpabilisante. Ses mots : assiette, mobilité, « ce n’est pas une fatalité ».<br>Interdits : guérir, soigner, miracle, détox, chiffres sans source.</p>
+    </div>
+    <div>
+      <h3>SES 3 PILIERS DE CONTENU <span class="t p">PROPOSÉ</span></h3>
+      <ul>
+        <li><b>Valeur (tu)</b> : le petit-déj pain-confiture-jus et quoi mettre à la place · pourquoi Mireille mange léger le soir · 10 minutes de marche après le repas <span class="t v">À SOURCER</span></li>
+        <li><b>Connexion (je)</b> : clouée au lit à 34&nbsp;ans · mon épicerie de Douala qui a perdu 80&nbsp;% de son chiffre · pourquoi je me suis formée.</li>
+        <li><b>Vente (elle)</b> : dès maintenant, les 90&nbsp;jours expliqués (pour qui, pour qui ce n’est pas) · ensuite, témoignages avec accord · une cliente suivie 90&nbsp;jours.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>PREUVES À CONSTRUIRE EN 90 JOURS <span class="t r">À REMPLIR</span></h3>
+      <ul><li>Le vrai nombre de personnes accompagnées (100+ ou 250&nbsp;?).</li><li>3 témoignages avec accord écrit.</li><li>1 cliente suivie 90&nbsp;jours, en série, avec son accord.</li></ul>
+    </div>
+  </div>
+
+  <div class="cols" style="margin-top:4px">
+    <div class="tip"><b>PRO TIP</b>Sa cliente a déjà tout essayé. Ne lui vends pas un aliment de plus. Vends-lui enfin de comprendre son corps.</div>
+    <div class="tip" style="border-color:#E3B4AE"><b style="color:var(--red)">LES DEVOIRS</b>1. Mireille valide SOL et la phrase. 2. Le vrai nombre de clientes. 3. 10 vrais mots de clientes. 4. 3 accords de témoignage. 5. Relecture santé. 6. Fixer le prix. 7. Brancher ASSIETTE → questionnaire. 8. Écrire à 10 contacts chauds cette semaine.</div>
+  </div>
+
+  <div class="sum" style="margin-top:10px">
+    <b class="h">SI TU NE LIS QUE ÇA <span class="t p">PROPOSÉ</span></b>
+    <p>Sa cliente : la Pilière. Son mot : assiette. Son ennemi : « apprendre à vivre avec la douleur ».<br>Sa promesse : reprendre ses activités en changeant d’assiette, sans régime ni privation, avec la méthode SOL.<br>Statut : une thèse à tester 30&nbsp;jours. On mesure les DM ASSIETTE, les appels réservés et les ventes du 90&nbsp;jours.</p>
+  </div>
+  <div class="foot"><span>Méthode : Hormozi, April Dunford, Ries et Trout, Seth Godin, Blair Enns, Donald Miller (Brain 03-Livres/experts-positionnement)</span><span>2/2</span></div>
+</div>
+<script>
+document.fonts.ready.then(() => {
+  const svg = document.getElementById('sk'), rc = rough.svg(svg), NS = 'http://www.w3.org/2000/svg';
+  const INK = '#232323', GOLD = '#1D4ED8', RED = '#C2453B';
+  const txt = (x, y, s, size, color, w = 700) => { const t = document.createElementNS(NS, 'text'); t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('font-size', size); t.setAttribute('text-anchor', 'middle'); t.setAttribute('font-weight', w); t.style.fill = color; t.textContent = s; svg.appendChild(t); };
+  const box = (x, y, w, h, o) => svg.appendChild(rc.rectangle(x, y, w, h, Object.assign({ stroke:INK, strokeWidth:2, roughness:1.1 }, o)));
+  const arrow = (x1, y1, x2, y2, c) => { svg.appendChild(rc.line(x1, y1, x2, y2, { stroke:c, strokeWidth:2, roughness:1 })); const a = Math.atan2(y2 - y1, x2 - x1), L = 10; svg.appendChild(rc.line(x2, y2, x2 - L * Math.cos(a - .45), y2 - L * Math.sin(a - .45), { stroke:c, strokeWidth:2 })); svg.appendChild(rc.line(x2, y2, x2 - L * Math.cos(a + .45), y2 - L * Math.sin(a + .45), { stroke:c, strokeWidth:2 })); };
+  const row = (y, label, steps, c, last) => {
+    txt(40, y + 32, label, 15, c);
+    steps.forEach((s, i) => {
+      const x = 92 + i * 205, w = 168;
+      const end = i === steps.length - 1;
+      box(x, y, w, 56, end ? { stroke:c, fill: last, fillStyle:'solid' } : {});
+      txt(x + w / 2, y + 35, s, 18, end ? c : INK);
+      if (!end) arrow(x + w + 4, y + 28, x + 205 - 6, y + 28, INK);
+    });
+  };
+  row(6, 'AVANT', ['« vis avec »', 'régimes, pilules', 'rien de clair'], RED, '#FBE7E4');
+  row(84, 'APRÈS', ['son historique', 'la méthode SOL', 'elle comprend'], GOLD, '#EFF4FF');
+});
+</script>
+</body>
+</html>
