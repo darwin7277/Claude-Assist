@@ -18,7 +18,7 @@
 - Chrome : `google-chrome` (déjà installé) au lieu du chemin `/Applications/...`, avec `--no-sandbox`.
 - Pas de trousseau Mac. Une clé API (ElevenLabs, autre) se range dans les réglages de l'environnement cloud (secret réseau), jamais dans le chat ni dans un fichier.
 - Pas installés ici : le Monteur (`supermonteur`), Super Studio la vitrine, SuperDA et les musiques. Si je les demande : dis-le en une ligne et propose ce qui marche (scripts, carrousel, slides, copy).
-- Le Scripteur écrit les scripts, mais la transcription de vidéo dépend du Monteur : pas disponible ici.
+- Le Scripteur écrit les scripts. Transcrire un audio ou une vidéo marche ici : `pip install faster-whisper`, modèle `small` (environnement « Claude-Assist », huggingface autorisé), audio converti d'abord par ffmpeg en `-ac 1 -ar 16000 -f f32le` puis lu avec numpy (le décodage direct plante). 34 min d'audio = environ 6 min.
 
 ## Premier lancement
 - Si la partie « Qui je suis » contient encore « À REMPLIR » : propose-moi tout de suite le skill `bienvenue`, avant toute autre chose.

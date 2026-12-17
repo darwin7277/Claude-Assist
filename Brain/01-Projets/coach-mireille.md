@@ -123,14 +123,58 @@ Contenu → commentaire (mot-clé) → questionnaire → appel ou Zoom → propo
 ## À trancher (contradictions trouvées)
 1. Quelle méthode est active : DRS, ERA ou SOL ?
 2. Prix actuel de l'offre individuelle : 1 000 ou 1 500 CAD (ou nouveau tarif depuis le 01/12) ?
-3. Cible : femmes 40+ avec douleurs, ou femmes entrepreneures ?
+3. Cible : femmes 40+ avec douleurs, ou femmes entrepreneures ? (podcast : 45-70 ans qui ont tout donné au travail : les deux se rejoignent)
+5. Nombre de personnes accompagnées : 100+ (podcast) ou 250 (ChatGPT) ?
 4. Les 5 000 €/mois : en euros ou en CAD ?
 
+## Ce qu'elle dit dans le podcast « Analyse de contenu » (17/12/2026, ses mots)
+Transcription : `06-Contenu/sources/2026-12-17-podcast-analyse-de-contenu.md`.
+
+### Qui elle est (version podcast)
+- A « résolu » son arthrose il y a 7 ans ; accompagne depuis 5 ans (mobilité + poids de santé).
+- « Plus de 100 personnes accompagnées » (ailleurs : 250). Chiffre à confirmer avec elle avant de le publier.
+
+### Sa cible (ICP)
+- Personnes de **45 à 70 ans** avec douleurs articulaires (arthrose, arthrite auto-immune, polyarthrite).
+- Le cœur : celles qui **ont tout donné au travail** (souvent entrepreneures, pilier de leur activité) sans avoir appris à bien manger pour que leur corps suive. Sans les culpabiliser : elles ne savaient pas.
+- Elle sait que « personnes avec douleurs articulaires » est trop large et veut une cible clé qui se reconnaît.
+- Ce qu'elles vivent : désespérées, ne croient plus à la guérison, ont énormément dépensé (régimes, privations, compléments, graines, pommades, chirurgie parfois) et ont toujours mal, ne perdent pas de poids. Ont perdu leur travail ou leur activité (« elles faisaient 80 % de l'activité »), leur force, leur confiance.
+- Leurs peurs : vais-je guérir ? Ma vie sera-t-elle comme avant ? Pourrai-je m'occuper de ma famille ?
+- Ce qu'elles veulent : mobilité, énergie, poids d'avant, vitalité, reprendre leurs occupations, la joie de vivre, « revivre comme avant malgré l'âge ».
+- Croyance à casser : à peine **10 %** de son audience croit au lien alimentation ↔ douleurs (son estimation).
+
+### L'ennemi
+- Le message « il faut apprendre à vivre avec la douleur ». Le médecin n'est pas formé en nutrition et ne fait pas le lien.
+- Les régimes, restrictions et achats au hasard. Les produits ultra-transformés.
+- Le petit-déjeuner « toxique » classique : pain, confiture, jus d'orange.
+
+### Sa méthode (sa vision)
+- Pas de restriction : savoir quoi manger, à quel moment, selon son activité, sa morphologie, ses goûts. Bien cuisiner, bonnes combinaisons.
+- Rythme : matin équilibré mais léger, midi plus consistant, soir très léger (pour un sommeil réparateur).
+- Refaire l'historique de la personne depuis l'enfance pour trouver où le problème a commencé. Chaque cas = suivi personnalisé. « Le terrain n'a pas été corrigé » explique pourquoi certaines opérées ont encore mal.
+- « L'arthrose n'est pas une fatalité. » Le corps peut se réparer si on le met dans les bonnes conditions.
+
+### Ses 6 piliers de contenu (ce qu'elle veut montrer)
+1. **Alimentation** : petit-déj classique, ultra-transformés (burgers, jus industriels) + une alternative saine à chaque fois. Rythme des repas.
+2. **Santé digestive** : microbiote, dysbiose, perméabilité intestinale ↔ inflammation des articulations.
+3. **Sommeil** : réparation nocturne, repas lourd tard = corps qui digère au lieu de réparer.
+4. **Hydratation** : sa formule « poids × 3 ÷ 100 = litres d'eau par jour » ; liquide synovial.
+5. **Mouvement** : bouger malgré la douleur (liquide synovial, circulation) ; 10 min de marche ou 20 squats après le repas.
+6. **Stress** : la peur de ne pas guérir aggrave la douleur ; connaître le chemin rassure.
+- Règle : chaque vidéo = **une clé** concrète. Mix : problème + éducation + démonstrations + engagement, pour bâtir une communauté qui a confiance et passe à l'accompagnement.
+
+### Sa demande (le vrai besoin)
+- « Je connais des choses mais je ne sais pas comment les transmettre à mon audience. » Elle veut qu'on lui dise : ton sujet c'est ça, présente-le comme ça.
+- Être positionnée pour attirer des gens **qualifiés**, qui veulent comprendre leur corps et prendre leur santé en main.
+
+### À vérifier avant de publier (note de Claude)
+- Plusieurs affirmations du podcast sont à sourcer ou à adoucir avant d'être dites : « l'arthrose est une maladie d'encrassement / de toxines », « 4 h de sommeil réparateur valent mieux que 8 », douleurs articulaires → diabète, hypertension, insuffisance rénale, formule d'hydratation. Passer par des sources sérieuses (et l'agent compliance pour les pubs).
+
 ## Où on en est
-- 17/12/2026 : import ChatGPT fait. Podcast « Analyse de contenu » (34 min, sur son ICP et son offre) reçu, transcription en attente (accès réseau).
+- 17/12/2026 : import ChatGPT fait. Podcast « Analyse de contenu » transcrit et résumé ci-dessus.
 
 ## Prochaine étape
-- Transcrire le podcast, puis lancer le positionneur pour trancher les 4 points ci-dessus.
+- Lancer le positionneur pour trancher les 4 points ci-dessus.
 
 ## Décisions
 - Voir `05-Decisions/2026-12-17-cadre-coach-mireille.md`.

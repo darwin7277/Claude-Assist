@@ -9,8 +9,8 @@ source: skill ma-marque
 
 ## Ma cible (client idéal)
 - Qui : femmes 40-45 ans et plus, autrefois actives, douleurs durables (genoux, hanches, dos) qui limitent mobilité et autonomie, ont tout essayé et perdent espoir. Variante récente (15/12/2026) : femmes entrepreneures. À trancher.
-- Son problème n°1, dans ses mots : À REMPLIR (voir podcast)
-- Ce qui le fait acheter : À REMPLIR
+- Son problème n°1, dans ses mots : « On m'a dit d'apprendre à vivre avec la douleur. » A tout essayé et tout dépensé, a toujours mal, a perdu son activité et sa confiance.
+- Ce qui le fait acheter : comprendre enfin le lien entre son mode de vie et ses douleurs, un chemin clair sans privation, l'histoire de Mireille (elle est passée par là). Envie : mobilité, énergie, poids d'avant, s'occuper de sa famille.
 
 ## Mon offre et mes CTA
 - Ce que je vends : accompagnement nutrition tropicale 90 jours (ERA / SOL) + groupe ERA Ensemble 4 semaines
@@ -29,6 +29,7 @@ source: skill ma-marque
 - Croître (toucher des inconnus) : À REMPLIR %
 - Convertir (faire acheter) : À REMPLIR %
 - Fidéliser (créer le lien) : À REMPLIR %
+- Piliers (podcast 17/12/2026) : alimentation, santé digestive, sommeil, hydratation, mouvement, stress. Une clé concrète par vidéo.
 - Formats choisis : À REMPLIR (questions-réponses, audit en live, tableau blanc, voix off sur B-roll, carrousel...)
 
 ## Comptes de référence (pour la veille)
