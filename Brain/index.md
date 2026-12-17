@@ -1,5 +1,5 @@
 # Index du Brain
-Généré automatiquement le 2026-12-17 21:00 par `python3 ~/Documents/Brain/_outils/brain.py`. Ne pas éditer à la main : écrasé à chaque passage.
+Généré automatiquement le 2026-12-17 21:04 par `python3 ~/Documents/Brain/_outils/brain.py`. Ne pas éditer à la main : écrasé à chaque passage.
 
 Lire dans cet ordre : [[hot]] (état actuel) → cet index → seulement les fichiers utiles. Écrire une note : [[README]] (règles).
 Ligne = `[[chemin]] · ce qu'il y a dedans · date de modif`. **Taille en gras** = gros fichier (20 Ko et plus) : grep d'abord, puis lire la section. ⚠ = périmé : ne pas s'appuyer dessus, lire le fichier indiqué par →.

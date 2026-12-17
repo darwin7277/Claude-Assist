@@ -5,12 +5,12 @@ statut: actif
 sujets: [positionnement, offre, contenu]
 source: skill positionneur, 17/12/2026 (import ChatGPT + podcast « Analyse de contenu » + choix de Darwin)
 ---
-# Positionnement de Coach Mireille (V1 brouillon, 17/12/2026)
+# Positionnement de Coach Mireille (V1, 17/12/2026)
 
 Étiquettes : [VALIDÉ] choisi par Darwin · [CLIENT] dit par Mireille (podcast, ChatGPT) · [PROPOSÉ] à valider · [À REMPLIR] manque · [À VÉRIFIER] estimation ou à faire relire par un pro de santé.
 Ordre de lecture = ordre de la méthode (April Dunford) : la cliente d'abord, la phrase à la fin.
 
-## 1. Sa cliente : « La Pilière » [PROPOSÉ pour le surnom]
+## 1. Sa cliente : « La Pilière » [VALIDÉ]
 - Qui [VALIDÉ] : femmes actives ou entrepreneures, 45-65 ans.
 - Portrait [CLIENT, d'après Mireille] : elle a porté son activité et sa famille à bout de bras, sans avoir appris à manger pour que son corps suive. Aujourd'hui ses articulations la freinent : elle a lâché une partie de son activité, elle a perdu de sa force et de sa confiance. Elle a déjà beaucoup dépensé (régimes, compléments, pommades, parfois une opération) et elle a encore mal. On lui a dit d'apprendre à vivre avec.
 - Ce qu'elle veut [CLIENT] : retrouver sa mobilité, son énergie, son poids d'avant, reprendre ses occupations, s'occuper des siens, « revivre comme avant ».
@@ -44,8 +44,8 @@ Ordre de lecture = ordre de la méthode (April Dunford) : la cliente d'abord, la
 - Claim d'expertise [PROPOSÉ] : « La nutrition tropicale pensée pour les articulations des femmes qui ont tout donné au travail. »
 
 ## 5. Phrase (le résultat de tout ce qui précède)
-- A (courte) [PROPOSÉ] : « J'aide les femmes actives de 45 à 65 ans à reprendre leurs activités en changeant leur assiette, sans régime ni privation, grâce à la méthode SOL. »
-- B (longue) [PROPOSÉ] : « J'aide les femmes de 45 à 65 ans qui ont tout donné à leur travail à reprendre leurs activités en changeant leur assiette, sans régime ni privation, en complément de leur suivi médical, grâce à la méthode SOL. »
+- **Phrase retenue** : A (courte) [VALIDÉ 17/12/2026, méthode SOL à confirmer par Mireille] : « J'aide les femmes actives de 45 à 65 ans à reprendre leurs activités en changeant leur assiette, sans régime ni privation, grâce à la méthode SOL. »
+- B (longue, version de secours) : « J'aide les femmes de 45 à 65 ans qui ont tout donné à leur travail à reprendre leurs activités en changeant leur assiette, sans régime ni privation, en complément de leur suivi médical, grâce à la méthode SOL. »
 - Test de Philip Morgan : on a retiré « nutrition tropicale », « microbiote », « naturopathie » (ses passions à elle). Reste ce que la cliente veut : reprendre ses activités, ne pas se priver.
 - Relecture santé avant usage public [À VÉRIFIER].
 
