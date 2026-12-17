@@ -7,3 +7,4 @@ statut: actif
 
 - Brain installé (vide).
 - 2026-12-17 · Profil créé (skill bienvenue).
+- 2026-12-17 · Import ChatGPT (Coach Mireille) : projet, décisions, voix, stratégie, cas clients.

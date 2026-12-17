@@ -8,18 +8,19 @@ source: skill ma-marque
 # Ma stratégie de contenu
 
 ## Ma cible (client idéal)
-- Qui : À REMPLIR (métier, âge, situation)
-- Son problème n°1, dans ses mots : À REMPLIR
+- Qui : femmes 40-45 ans et plus, autrefois actives, douleurs durables (genoux, hanches, dos) qui limitent mobilité et autonomie, ont tout essayé et perdent espoir. Variante récente (15/12/2026) : femmes entrepreneures. À trancher.
+- Son problème n°1, dans ses mots : À REMPLIR (voir podcast)
 - Ce qui le fait acheter : À REMPLIR
 
 ## Mon offre et mes CTA
-- Ce que je vends : À REMPLIR (sans prix dans le contenu)
-- CTA principal : À REMPLIR (ex. « Commente GUIDE, je t'envoie... » / « Réserve ton appel »)
+- Ce que je vends : accompagnement nutrition tropicale 90 jours (ERA / SOL) + groupe ERA Ensemble 4 semaines
+- CTA principal : « Commente ACCOMPAGNEMENT » → échange en privé → questionnaire → appel
 - Freebies qui existent vraiment (mot-clé → ce qu'il reçoit) :
-  - À REMPLIR
+  - ENSEMBLE → infos du groupe ERA Ensemble
+  - Aucun freebie confirmé à ce jour : ne pas en inventer
 
 ## Réseaux et volume
-- Réseaux : À REMPLIR (Instagram, TikTok, YouTube Shorts, YouTube long, LinkedIn, Facebook)
+- Réseaux : Instagram (géré par Darwin), Facebook « Coach Mireille », TikTok « Coach Mireille Canada »
 - Compte principal : À REMPLIR (@)
 - Volume : À REMPLIR reels / semaine (palier de départ conseillé : 3 à 7, on monte après 2 semaines sans rater)
 - YouTube long : À REMPLIR (0 ou 1 par semaine)
@@ -34,4 +35,4 @@ source: skill ma-marque
 - À REMPLIR (créateurs de ma niche, autres pays compris)
 
 ## Décisions (datées)
-- 
+- 17/12/2026 : pré-rempli depuis l'import ChatGPT. Plan de juin 2026 : 5 contenus/semaine.

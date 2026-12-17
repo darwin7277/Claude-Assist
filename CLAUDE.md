@@ -2,10 +2,10 @@
 
 <!-- PROFIL:DEBUT -->
 ## Qui je suis
-- Darwin. Je gère le compte Instagram de ma mère, coach en nutrition contre l'arthrose.
+- Darwin. Je gère le compte Instagram de ma mère, Coach Mireille (Mobilité Tropicale), coach en nutrition tropicale contre l'arthrose. Tout : `Brain/01-Projets/coach-mireille.md`.
 - Objectif n°1 (3 mois, d'ici mi-mars 2027) : la faire gagner 5 000 €/mois.
 - J'utilise Claude pour : le business (offre, vente) et le contenu Instagram.
-- Niveau IA : j'utilise déjà ChatGPT (import de son historique prévu plus tard).
+- Niveau IA : j'utilise déjà ChatGPT (import fait le 17/12/2026).
 - Je veux l'output. Réponses détaillées : explique le pourquoi, j'aime comprendre.
 - Tutoiement.
 <!-- PROFIL:FIN -->

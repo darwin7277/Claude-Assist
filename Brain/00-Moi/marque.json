@@ -1,8 +1,14 @@
 {
-  "nom": "",
+  "nom": "Coach Mireille",
   "pseudo": "",
-  "marque": "",
-  "noms_propres": [],
+  "marque": "Mobilité Tropicale",
+  "noms_propres": [
+    "Coach Mireille",
+    "Ngoualem Mireille",
+    "Mobilité Tropicale",
+    "ERA Ensemble",
+    "Longrich"
+  ],
   "logo": "",
   "couleurs": {
     "principale": "#2563EB",

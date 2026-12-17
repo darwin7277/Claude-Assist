@@ -7,10 +7,11 @@ statut: actif
 
 - Prénom : Darwin
 - Activité : je gère le compte Instagram de ma mère, coach en nutrition spécialisée contre l'arthrose (rôle : gestion du compte, contenu, business).
-- Ce que je vends (et à quel prix) : coaching nutrition anti-arthrose de ma mère. Offre et prix : À REMPLIR (skill `offre`).
-- Mon client idéal : personnes qui souffrent d'arthrose et veulent agir par l'alimentation. Détails : À REMPLIR (skill `positionneur`).
+- Ce que je vends (et à quel prix) : coaching nutrition anti-arthrose de ma mère. Détails complets : `01-Projets/coach-mireille.md` (offre 90 jours 1 000 ou 1 500 CAD, groupe 49,99 CAD).
+- Mon client idéal : personnes qui souffrent d'arthrose et veulent agir par l'alimentation. Femmes 40+ (ou femmes entrepreneures), à trancher.
 - Mon objectif dans 90 jours : 5 000 €/mois de chiffre d'affaires pour ma mère (échéance mi-mars 2027).
 - Mes réseaux : Instagram (compte de ma mère).
 - Ma façon de parler (tu/vous, ton) : tutoiement avec Claude. Réponses détaillées, j'aime comprendre. Ton du compte : À REMPLIR (skill `ma-marque`).
 - Usages de Claude : business (offre, vente) + création de contenu.
 - Niveau IA : utilise déjà ChatGPT. Import de l'historique ChatGPT : prévu plus tard.
+- Ma mère : Coach Mireille (Ngoualem Mireille), marque Mobilité Tropicale, basée au Québec, originaire de Douala.

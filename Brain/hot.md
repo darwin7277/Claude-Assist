@@ -5,7 +5,8 @@ statut: actif
 ---
 # Où j'en suis
 
-- Darwin gère le compte Instagram de sa mère, coach en nutrition contre l'arthrose.
-- Objectif n°1 : 5 000 €/mois pour elle d'ici mi-mars 2027.
-- Profil rempli le 17/12/2026. Prochaines étapes : positionnement, offre, puis contenu.
-- À faire plus tard : importer l'historique ChatGPT.
+- Darwin gère le compte Instagram de sa mère, Coach Mireille (Ngoualem Mireille, marque Mobilité Tropicale), coach en nutrition tropicale contre l'arthrose, au Québec.
+- Objectif n°1 : 5 000/mois pour elle d'ici mi-mars 2027 (euros ou CAD à confirmer). Tout son business : `01-Projets/coach-mireille.md`.
+- 17/12/2026 : import ChatGPT fait (projet, décisions, voix, stratégie, cas clients).
+- En cours : transcription du podcast « Analyse de contenu » (ICP + offre), puis positionneur.
+- À trancher : méthode active (DRS / ERA / SOL), prix actuel (1 000 ou 1 500 CAD), cible (femmes 40+ ou entrepreneures).
