@@ -5,5 +5,7 @@ statut: actif
 ---
 # Où j'en suis
 
-- Brain installé. Il se remplit tout seul au fil des chats.
-- Pour commencer, dis à Claude : « Pose-moi des questions pour remplir mon Brain (qui je suis, mon activité, mes clients, mes objectifs) ».
+- Darwin gère le compte Instagram de sa mère, coach en nutrition contre l'arthrose.
+- Objectif n°1 : 5 000 €/mois pour elle d'ici mi-mars 2027.
+- Profil rempli le 17/12/2026. Prochaines étapes : positionnement, offre, puis contenu.
+- À faire plus tard : importer l'historique ChatGPT.

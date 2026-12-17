@@ -2,8 +2,12 @@
 
 <!-- PROFIL:DEBUT -->
 ## Qui je suis
-- À REMPLIR : lance le skill `bienvenue` (3 minutes de questions cliquables) pour remplir cette partie.
-- En attendant : pars du principe que je suis un immense débutant. Je veux l'output, pas le comment.
+- Darwin. Je gère le compte Instagram de ma mère, coach en nutrition contre l'arthrose.
+- Objectif n°1 (3 mois, d'ici mi-mars 2027) : la faire gagner 5 000 €/mois.
+- J'utilise Claude pour : le business (offre, vente) et le contenu Instagram.
+- Niveau IA : j'utilise déjà ChatGPT (import de son historique prévu plus tard).
+- Je veux l'output. Réponses détaillées : explique le pourquoi, j'aime comprendre.
+- Tutoiement.
 <!-- PROFIL:FIN -->
 
 ## Mode cloud (prioritaire sur le reste de ce fichier)
