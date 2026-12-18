@@ -178,3 +178,4 @@ Transcription : `06-Contenu/sources/2026-12-17-podcast-analyse-de-contenu.md`.
 
 ## Décisions
 - Voir `05-Decisions/2026-12-17-cadre-coach-mireille.md`.
+- 18/12/2026 : 1er écran de la page d'offre SOL 90 jours (juge 10/10), dans Contenu/funnel/coach-mireille/copy/site/. Photo de Mireille à fournir.

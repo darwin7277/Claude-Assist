@@ -13,6 +13,7 @@ statut: actif
 - À trancher : méthode SOL (Mireille confirme). Objectif en euros (= 5 à 8 clientes/mois).
 
 ## À faire moi-même
+- Envoyer une vraie photo de Mireille pour la page d'offre (visage bien éclairé, souriante, fond simple).
 - Demander à Mireille : valide-t-elle la méthode SOL ? Combien de personnes a-t-elle vraiment accompagnées ?
 - Récolter 10 vrais mots de clientes (commentaires, DM, WhatsApp).
 - Mireille demande l'accord écrit de 3 clientes pour témoigner.
