@@ -13,3 +13,4 @@ statut: actif
 - 2026-12-17 · Positionnement validé par Darwin : phrase A, surnom la Pilière (SOL à confirmer par Mireille).
 - 2026-12-18 · Offre SOL 90 jours à 1 500 CAD proposée (juge 9/10 contre 2 alternatives) : 04-Audits/offre-mobilite-tropicale-2026-12-18.md.
 - 2026-12-18 · Offre validée : 1 500 CAD, 3 paiements, 5 places/mois. Nom plus tard, garantie à valider par Mireille.
+- 2026-12-18 · Règle outils : payer seulement si le problème réglé vaut le prix (Blotato pas encore, DM ASSIETTE à la main).

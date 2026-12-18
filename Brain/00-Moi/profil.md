@@ -15,3 +15,4 @@ statut: actif
 - Usages de Claude : business (offre, vente) + création de contenu.
 - Niveau IA : utilise déjà ChatGPT. Import de l'historique ChatGPT : prévu plus tard.
 - Ma mère : Coach Mireille (Ngoualem Mireille), marque Mobilité Tropicale, basée au Québec, originaire de Douala.
+- Outils payants : avant de proposer un outil payant, évaluer si le problème qu'il règle est assez fréquent et coûteux pour valoir le prix (ex. Blotato pas utile tant qu'il y a peu de commentaires). Proposer d'abord la version gratuite ou à la main, et dire à partir de quand l'outil devient rentable.

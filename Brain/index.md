@@ -1,5 +1,5 @@
 # Index du Brain
-Généré automatiquement le 2026-12-18 19:02 par `python3 ~/Documents/Brain/_outils/brain.py`. Ne pas éditer à la main : écrasé à chaque passage.
+Généré automatiquement le 2026-12-18 19:11 par `python3 ~/Documents/Brain/_outils/brain.py`. Ne pas éditer à la main : écrasé à chaque passage.
 
 Lire dans cet ordre : [[hot]] (état actuel) → cet index → seulement les fichiers utiles. Écrire une note : [[README]] (règles).
 Ligne = `[[chemin]] · ce qu'il y a dedans · date de modif`. **Taille en gras** = gros fichier (20 Ko et plus) : grep d'abord, puis lire la section. ⚠ = périmé : ne pas s'appuyer dessus, lire le fichier indiqué par →.
@@ -21,7 +21,7 @@ Ligne = `[[chemin]] · ce qu'il y a dedans · date de modif`. **Taille en gras**
 
 ## 00-Moi (44)
 - [[00-Moi/da]] · Ma direction artistique en mots : style, ambiance, tenues, lieux de tournage, ce qu'on évite. Les valeurs techniques (couleurs, polices, logo) sont dans marque.json. · 17/12
-- [[00-Moi/profil]] · Qui je suis, ce que je vends, à qui, mes objectifs. À lire quand Claude travaille sur mon activité. · 17/12
+- [[00-Moi/profil]] · Qui je suis, ce que je vends, à qui, mes objectifs. À lire quand Claude travaille sur mon activité. · 18/12
 - [[00-Moi/strategie-contenu]] · Ma stratégie de contenu : cible, offre, CTA, réseaux, volume et mix de formats. Lue par le Scripteur, le Publieur, le Carrousel et la veille. · 17/12
 - [[00-Moi/voix-contenu]] · Ma voix dans mon contenu : ton, lignes rouges, histoires, preuves, formats. À lire avant tout script, légende ou carrousel. · 17/12
 - [[00-Moi/regles-agents/README]] · Comment marchent les carnets des agents : chaque correction = 1 règle dans le carnet de l'agent. À lire avant d'écrire dans un carnet. · 17/12
