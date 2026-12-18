@@ -9,9 +9,11 @@ statut: actif
 - Objectif n°1 : 5 000 €/mois pour elle d'ici mi-mars 2027 (en euros, confirmé). Tout son business : `01-Projets/coach-mireille.md`.
 - 17/12/2026 : import ChatGPT fait (projet, décisions, voix, stratégie, cas clients).
 - Podcast « Analyse de contenu » transcrit : cible 45-70 ans qui ont tout donné au travail, 6 piliers (alimentation, digestion, sommeil, eau, mouvement, stress). Positionnement V1 écrit (cliente la Pilière, mot Assiette, ennemi « apprendre à vivre avec la douleur », offre 90 jours, Instagram) : `01-Projets/coach-mireille-positionnement.md`, à valider.
-- À trancher : méthode SOL (Mireille confirme), prix du 90 jours (Créateur d'offres). Objectif en euros (= 5 à 8 clientes/mois).
+- Offre : SOL 90 jours, individuel, 1 500 CAD (comptant, 3 x 500 ou 6 x 250), 5 places par mois = 7 500 CAD. Fiche : `04-Audits/offre-mobilite-tropicale-2026-12-18.md`. Nom à établir plus tard.
+- À trancher : méthode SOL (Mireille confirme). Objectif en euros (= 5 à 8 clientes/mois).
 
 ## À faire moi-même
 - Demander à Mireille : valide-t-elle la méthode SOL ? Combien de personnes a-t-elle vraiment accompagnées ?
 - Récolter 10 vrais mots de clientes (commentaires, DM, WhatsApp).
 - Mireille demande l'accord écrit de 3 clientes pour témoigner.
+- Demander à Mireille si elle accepte la garantie (6 suivis + carnet → 30 jours offerts si pas autonome) et si elle est à l'aise pour annoncer 1 500 CAD.
