@@ -23,21 +23,157 @@
   .prix { text-align:center; margin-top:10px; font-size:14px; color:var(--texte); }
   .prix b { color:var(--fonce); }
   .places { text-align:center; margin-top:4px; font-size:12.5px; color:var(--doux); }
+
+  section.b { padding:44px 22px; }
+  section.b.teinte { background:var(--teinte); }
+  .k { font-size:12px; font-weight:600; letter-spacing:.14em; color:var(--bleu); text-transform:uppercase; }
+  h2 { font-family:Archivo, sans-serif; font-weight:800; font-size:28px; line-height:1.08; letter-spacing:-.02em; color:var(--fonce); margin-top:8px; }
+  .lg { font-size:16px; line-height:1.5; margin-top:10px; }
+  .chiffres { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; }
+  .chiffres > div { background:#fff; border:1px solid var(--ligne); border-radius:18px; padding:16px 14px; }
+  .chiffres b { font-family:Archivo, sans-serif; font-size:34px; color:var(--bleu); display:block; line-height:1; }
+  .chiffres span { font-size:13.5px; line-height:1.35; display:block; margin-top:6px; }
+  .video { margin-top:18px; aspect-ratio:4/5; border-radius:22px; background:#DCE6FB; display:flex; align-items:center; justify-content:center; color:#5B6B8C; font-size:14px; font-weight:500; text-align:center; padding:20px; }
+  .preuves { list-style:none; margin-top:16px; }
+  .preuves li { padding:12px 0; border-top:1px solid var(--ligne); font-size:15px; line-height:1.4; }
+  .preuves li b { color:var(--fonce); }
+  .av { display:grid; gap:10px; margin-top:18px; }
+  .av > div { border-radius:18px; padding:15px 16px; font-size:15px; line-height:1.4; }
+  .av .a { background:#F3F4F6; color:#4B5563; }
+  .av .p { background:#fff; border:1.5px solid var(--bleu); color:var(--fonce); font-weight:500; }
+  .av small { display:block; font-size:11px; font-weight:700; letter-spacing:.12em; margin-bottom:4px; }
+  .av .a small { color:#9CA3AF; } .av .p small { color:var(--bleu); }
+  .mois { margin-top:18px; display:grid; gap:10px; }
+  .mois > div { display:flex; gap:14px; align-items:flex-start; background:#fff; border-radius:18px; padding:15px 16px; border:1px solid var(--ligne); }
+  .mois .l { font-family:Archivo, sans-serif; font-weight:800; font-size:26px; color:#fff; background:var(--bleu); width:46px; height:46px; border-radius:14px; display:flex; align-items:center; justify-content:center; flex:none; }
+  .mois > div > div:last-child { min-width:0; }
+  .mois { grid-template-columns:minmax(0,1fr); }
+  .mois b { display:block; font-size:16px; color:var(--fonce); }
+  .mois span { display:block; font-size:14px; line-height:1.4; margin-top:3px; }
+  .mois em { font-style:normal; font-size:12px; font-weight:600; color:var(--bleu); letter-spacing:.04em; }
+  .recu { margin-top:18px; display:grid; gap:10px; }
+  .recu > div { background:#fff; border:1px solid var(--ligne); border-radius:18px; padding:15px 16px; }
+  .recu .n { font-family:Archivo, sans-serif; font-weight:800; color:var(--bleu); font-size:15px; }
+  .recu b { display:block; font-size:16px; color:var(--fonce); margin-top:2px; }
+  .recu span { display:block; font-size:14px; line-height:1.4; margin-top:3px; }
+  .gros { text-align:center; margin-top:26px; }
+  .gros b { font-family:Archivo, sans-serif; font-size:46px; color:var(--fonce); letter-spacing:-.02em; display:block; }
+  .gros span { font-size:14px; color:var(--doux); }
+  details { border-top:1px solid var(--ligne); padding:15px 0; }
+  details:last-of-type { border-bottom:1px solid var(--ligne); }
+  summary { font-weight:600; font-size:16px; color:var(--fonce); list-style:none; cursor:pointer; }
+  summary::after { content:"+"; float:right; color:var(--bleu); font-weight:600; }
+  details[open] summary::after { content:"−"; }
+  details p { font-size:15px; line-height:1.5; margin-top:8px; }
+  .fin { text-align:center; }
+  .pas { margin-top:22px; padding:16px; border-radius:14px; background:#fff; border:1px solid var(--ligne); font-size:15px; line-height:1.45; }
+  .pas b { display:block; color:var(--fonce); margin-bottom:6px; }
+  .pas span { display:block; padding-left:20px; position:relative; }
+  .pas span::before { content:"×"; position:absolute; left:0; color:var(--doux); }
+  .pas.oui span::before { content:"✓"; color:var(--bleu); }
+  .legal { font-size:11.5px; line-height:1.5; color:var(--doux); margin-top:26px; text-align:left; }
 </style>
 </head>
 <body>
+<!-- BROUILLON : les 3 boutons attendent le lien du questionnaire (7 questions). Photo et vidéo de Mireille à remplacer avant mise en ligne. -->
 <section class="hero">
   <div class="marque">Mobilité Tropicale</div>
   <h1>Change d’assiette,<br><span>pas de vie.</span></h1>
-  <p class="sous">90&nbsp;jours d’accompagnement pour les femmes actives qui veulent reprendre leurs activités, sans régime ni privation. À côté d’un suivi médical, jamais à sa place.</p>
+  <p class="sous">Reprendre tes activités, sans régime ni privation. 90&nbsp;jours avec Mireille, coach en nutrition tropicale, à côté de ton suivi médical, jamais à sa place.</p>
   <div class="photo">
     <div class="vide">Photo de Coach Mireille à venir</div>
     <div class="auteur"><b>Mireille</b>, coach certifiée en nutrition tropicale.<br>Clouée au lit par l’arthrose à 34&nbsp;ans.</div>
   </div>
-  <p class="prereq">7 questions, puis un appel avec Mireille.</p>
-  <a class="btn" href="#questionnaire">Voir si c’est pour moi</a>
+  <p class="prereq">7 questions, puis Mireille t’appelle. À la fin, c’est toi qui décides.</p>
+  <a class="btn" href="#" data-a-brancher="lien du questionnaire">Voir si c’est pour moi</a>
   <p class="prix"><b>1&nbsp;500&nbsp;CAD</b> · ou 3&nbsp;×&nbsp;500&nbsp;CAD · ou 6&nbsp;×&nbsp;250&nbsp;CAD</p>
   <p class="places">5 places par mois</p>
+</section>
+
+<section class="b teinte">
+  <div class="k">Ce qui change</div>
+  <h2>Mireille regarde d’abord l’assiette.</h2>
+  <div class="av">
+    <div class="a"><small>SOUVENT</small>On lui dit d’apprendre à vivre avec la douleur.</div>
+    <div class="p"><small>AVEC MIREILLE</small>On refait son historique pour voir où ça a commencé.</div>
+    <div class="a"><small>SOUVENT</small>Elle enchaîne les régimes et se prive.</div>
+    <div class="p"><small>AVEC MIREILLE</small>Elle mange normalement&nbsp;: le bon aliment au bon moment.</div>
+    <div class="a"><small>SOUVENT</small>Elle achète compléments et pommades au hasard.</div>
+    <div class="p"><small>AVEC MIREILLE</small>Elle comprend avant d’acheter. Un complément seulement s’il est utile.</div>
+  </div>
+</section>
+
+<section class="b">
+  <div class="k">En 90 jours</div>
+  <h2>Un accompagnement individuel, à distance.</h2>
+  <div class="chiffres">
+    <div><b>90</b><span>jours d’accompagnement, à distance</span></div>
+    <div><b>6</b><span>suivis individuels avec Mireille</span></div>
+    <div><b>20+</b><span>recettes africaines et tropicales</span></div>
+    <div><b>1</b><span>jour ouvré au plus pour une réponse sur WhatsApp</span></div>
+  </div>
+</section>
+
+<section class="b teinte">
+  <div class="k">Qui est Mireille</div>
+  <h2>Elle est passée par là.</h2>
+  <p class="lg">À 34&nbsp;ans, l’arthrose l’a clouée au lit. En 2&nbsp;ans, son entreprise à Douala a perdu environ 80&nbsp;% de son chiffre. Elle a changé son assiette et son mode de vie. Aujourd’hui, elle accompagne d’autres femmes sur ce chemin.</p>
+  <p class="lg">Son histoire n’est pas une promesse pour toi. C’est pour ça qu’elle commence par ton historique à toi.</p>
+  <div class="video">Vidéo de Mireille à tourner&nbsp;: son histoire en 1 minute</div>
+  <ul class="preuves">
+    <li><b>Coach certifiée</b> en nutrition tropicale</li>
+    <li><b>Manipulatrice d’aliments certifiée</b> MAPAQ</li>
+    <li><b>Panéliste</b> à l’Expo Santé Mieux-Être 2026, Cégep de Lanaudière à L’Assomption</li>
+  </ul>
+</section>
+
+<section class="b">
+  <div class="k">La méthode SOL</div>
+  <h2>3 étapes sur 90&nbsp;jours.</h2>
+  <div class="mois">
+    <div><div class="l">S</div><div><em>ÉTAPE 1</em><b>Structurer l’assiette</b><span>Quoi manger, et quand&nbsp;: matin équilibré et léger, midi plus consistant, soir très léger. Sans restriction.</span></div></div>
+    <div><div class="l">O</div><div><em>ÉTAPE 2</em><b>Optimiser la digestion</b><span>Les bonnes associations, les bonnes cuissons, assez d’eau.</span></div></div>
+    <div><div class="l">L</div><div><em>ÉTAPE 3</em><b>Libérer le corps</b><span>Le mouvement, le sommeil, le stress&nbsp;: tout ce qui compte autour de l’assiette.</span></div></div>
+  </div>
+</section>
+
+<section class="b teinte">
+  <div class="k">Ce que tu reçois</div>
+  <h2>Tout est inclus dans les 1&nbsp;500&nbsp;CAD.</h2>
+  <div class="recu">
+    <div><span class="n">01</span><b>Un bilan de départ</b><span>Ton historique alimentaire, depuis l’enfance, pour comprendre d’où tu pars.</span></div>
+    <div><span class="n">02</span><b>6 suivis et ton plan</b><span>Un plan alimentaire ajusté avec toi, et un carnet de suivi.</span></div>
+    <div><span class="n">03</span><b>Tes recettes</b><span>Plus de 20 recettes africaines et tropicales, les «&nbsp;Douceurs maison&nbsp;», et l’atelier «&nbsp;Mes placards, mes courses, ma semaine&nbsp;».</span></div>
+    <div><span class="n">04</span><b>Mireille sur WhatsApp</b><span>Du lundi au vendredi, puis un bilan final et la communauté d’entraide.</span></div>
+  </div>
+  <div class="pas oui"><b>C’est pour toi si</b><span>tu es une femme active de 45 à 65&nbsp;ans.</span><span>tu veux reprendre tes activités sans renoncer à ta cuisine.</span></div>
+  <div class="pas"><b>Ce n’est pas pour toi si</b><span>tu cherches une solution rapide ou miracle.</span><span>tu veux arrêter ton traitement ou remplacer ton médecin.</span></div>
+  <div class="gros"><b>1&nbsp;500&nbsp;CAD</b><span>ou 3&nbsp;×&nbsp;500&nbsp;CAD · ou 6&nbsp;×&nbsp;250&nbsp;CAD</span></div>
+  <p class="prereq">7 questions, puis un appel avec Mireille.</p>
+  <a class="btn" href="#" data-a-brancher="lien du questionnaire">Voir si c’est pour moi</a>
+  <p class="places">5 places par mois&nbsp;: Mireille suit chaque femme elle-même.</p>
+</section>
+
+<section class="b">
+  <div class="k">Questions</div>
+  <h2>Tes questions</h2>
+  <div style="margin-top:14px">
+    <details><summary>J’ai déjà essayé beaucoup de choses. En quoi c’est différent&nbsp;?</summary><p>Mireille ne commence pas par un régime. Elle commence par ton historique alimentaire, depuis l’enfance. Elle ne te promet pas de résultat&nbsp;: elle regarde avec toi si les 90&nbsp;jours te conviennent.</p></details>
+    <details><summary>Je n’ai pas le temps de cuisiner.</summary><p>L’atelier «&nbsp;Mes placards, mes courses, ma semaine&nbsp;» sert à ça&nbsp;: organiser tes courses et ta semaine. Le but des 90&nbsp;jours&nbsp;: que tu saches composer tes repas seule.</p></details>
+    <details><summary>J’ai déjà beaucoup dépensé.</summary><p>Tu peux payer en 3 ou 6&nbsp;fois. Aucun complément obligatoire, aucun achat caché.</p></details>
+    <details><summary>Je vais devoir arrêter mes plats&nbsp;?</summary><p>Non. Les recettes sont africaines et tropicales. Tu gardes ta cuisine. Ce qui change, c’est l’heure et la façon de manger.</p></details>
+    <details><summary>Je dois acheter des compléments&nbsp;?</summary><p>Non. Ils ne sont ni inclus ni obligatoires. Mireille en parle seulement s’ils te sont utiles.</p></details>
+    <details><summary>Et mon médecin&nbsp;?</summary><p>L’accompagnement se fait à côté de ton suivi médical, jamais à sa place. Aucun changement de traitement sans l’avis de ton médecin.</p></details>
+    <details><summary>J’habite en Afrique, c’est possible&nbsp;?</summary><p>Oui. Tout se fait à distance, par appel et WhatsApp. Le paiement en 6&nbsp;fois est là pour ça.</p></details>
+    <details><summary>Comment se passe l’appel&nbsp;?</summary><p>Tu réponds à 7 questions. Mireille t’appelle ensuite pour voir avec toi si l’accompagnement te convient. À la fin de l’appel, c’est toi qui décides.</p></details>
+  </div>
+</section>
+
+<section class="b teinte fin">
+  <h2>Ton assiette d’abord.</h2>
+  <p class="lg">On regarde ensemble si les 90&nbsp;jours sont faits pour toi.</p>
+  <a class="btn" href="#" data-a-brancher="lien du questionnaire" style="margin-top:18px">Voir si c’est pour moi</a>
+  <p class="legal">Mobilité Tropicale, Coach Mireille. Accompagnement en alimentation et hygiène de vie. Il ne pose pas de diagnostic et ne remplace pas un avis médical. Les résultats varient d’une personne à l’autre. Mentions légales complètes et conditions de vente&nbsp;: à ajouter.</p>
 </section>
 </body>
 </html>

@@ -179,3 +179,5 @@ Transcription : `06-Contenu/sources/2026-12-17-podcast-analyse-de-contenu.md`.
 ## Décisions
 - Voir `05-Decisions/2026-12-17-cadre-coach-mireille.md`.
 - 18/12/2026 : 1er écran de la page d'offre SOL 90 jours (juge 10/10), dans Contenu/funnel/coach-mireille/copy/site/. Photo de Mireille à fournir.
+- 18/12/2026 : page d'offre complète, juge 9/10 (board copy appliqué). Avant mise en ligne : lien du questionnaire, photo, vidéo, garantie, mentions légales.
+- 20/12/2026 (Darwin) : Mireille est nutritionniste de formation, diplôme obtenu hors du Québec (non reconnu ici). Au Québec, le titre « nutritionniste » est réservé aux membres de l'ODNQ : ne pas l'écrire dans le contenu au Québec ; « coach en nutrition » reste sûr.

@@ -15,3 +15,11 @@ statut: actif
 - 2026-12-18 · Offre validée : 1 500 CAD, 3 paiements, 5 places/mois. Nom plus tard, garantie à valider par Mireille.
 - 2026-12-18 · Règle outils : payer seulement si le problème réglé vaut le prix (Blotato pas encore, DM ASSIETTE à la main).
 - 2026-12-18 · Page d'offre : 1er écran validé par le juge (10/10), en attente du vote de Darwin.
+- 2026-12-18 · Page d'offre SOL complète (8 blocs + pour qui / pas pour qui), board copy + juge 9/10. Manquent : lien questionnaire, photo, vidéo, garantie, mentions légales.
+- 2026-12-18 · 3 scripts reels « vivre avec la douleur » (CTA ASSIETTE), juge 10/10. Page d'offre mise en pause par Darwin.
+- 2026-12-20 · Veille offres arthrose (US + francophone) : 04-Audits/veille-offres-arthrose-2026-12-20.md. Skill veille-differenciation-marche installé.
+- 2026-12-20 · Veille formats arthrose (US + FR) : 04-Audits/veille-formats-arthrose-2026-12-20.md. Top 1 : défi 21 jours d'assiette tropicale.
+- 2026-12-20 · Fiche faits alimentation et arthrose : 7 faits + 3 épices/tropical, preuves par niveau, interdits et formulations prudentes, vu via recherche (PubMed bloqué). Verdict : seul le poids est solide, le reste faible, rien sur gombo/palme. Brain/02-Formations/faits-alimentation-arthrose.md
+- 2026-12-20 · 3 scripts squelette « n°1 » sur faits sourcés (02-Formations/faits-alimentation-arthrose.md), juge 9/10.
+- 2026-12-20 · Script « produits en paquet » sur la structure de Darwin (n°1 / coupable / ce qui nourrit / Voilà quoi faire / Numéro 1-2-3), juge 10/10.
+- 2026-12-20 · 2 scripts directs structure Darwin (kilos en trop, assiette occidentale).

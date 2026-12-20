@@ -18,3 +18,6 @@ statut: actif
 - Récolter 10 vrais mots de clientes (commentaires, DM, WhatsApp).
 - Mireille demande l'accord écrit de 3 clientes pour témoigner.
 - Demander à Mireille si elle accepte la garantie (6 suivis + carnet → 30 jours offerts si pas autonome) et si elle est à l'aise pour annoncer 1 500 CAD.
+- Demander à Mireille, pour la page d'offre : l'ordre des 3 étapes SOL (assiette, digestion, mouvement/sommeil/stress) lui va-t-il ? Peut-on écrire « À la fin de l'appel, c'est toi qui décides » (appel sans engagement) ?
+- Tourner la vidéo de Mireille : son histoire en 1 minute, format vertical.
+- Faire confirmer par Mireille les faits du script 1 avant de tourner : 80 % du chiffre perdu en 2 ans, mobilité retrouvée en moins d'un an.
