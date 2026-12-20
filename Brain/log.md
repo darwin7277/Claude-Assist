@@ -23,3 +23,5 @@ statut: actif
 - 2026-12-20 · 3 scripts squelette « n°1 » sur faits sourcés (02-Formations/faits-alimentation-arthrose.md), juge 9/10.
 - 2026-12-20 · Script « produits en paquet » sur la structure de Darwin (n°1 / coupable / ce qui nourrit / Voilà quoi faire / Numéro 1-2-3), juge 10/10.
 - 2026-12-20 · 2 scripts directs structure Darwin (kilos en trop, assiette occidentale).
+- 2026-12-20 · Script sommeil et douleur (Krause 2019, +126 % zone douleur après nuit blanche).
+- 2026-12-20 · Script sommeil et sucre (texte de Darwin, tel quel) + script sommeil et douleur.
