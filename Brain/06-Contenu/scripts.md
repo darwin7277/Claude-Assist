@@ -14,3 +14,5 @@ sujets: [contenu]
 | 20/12/2026 | Kilos en trop + assiette occidentale (structure Darwin) | La chose numéro un qui fait mal aux genoux à chaque pas | 06-Contenu/scripts/2026-12-20-kilos-et-assiette-occidentale.md | v1 | livré |
 | 20/12/2026 | Sommeil et douleur (mot pour mot vidéo virale) | Une seule nuit de mauvais sommeil peut rendre ton corps plus sensible à la douleur. | 06-Contenu/scripts/2026-12-20-sommeil-douleur.md | v1 | livré |
 | 20/12/2026 | Sommeil et sucre (texte de Darwin) | Une seule mauvaise nuit de sommeil peut faire réagir ton corps comme celui d'un prédiabétique. | 06-Contenu/scripts/2026-12-20-sommeil-prediabete.md | v1 | livré |
+| 20/12/2026 | Le plus dangereux pour tes articulations (mot pour mot vidéo cœur) | Le plus dangereux pour tes articulations, ce n'est pas la tomate | 06-Contenu/scripts/2026-12-20-plus-dangereux-articulations.md | v2 | livré |
+| 20/12/2026 | Important / Pas important (fêtes) | Voilà ce qui compte vraiment pour tes articulations pendant les fêtes | 06-Contenu/scripts/2026-12-20-important-pas-important-fetes.md | v1 | livré |

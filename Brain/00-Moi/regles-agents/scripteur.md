@@ -12,3 +12,4 @@ Si une nouvelle règle contredit une ancienne : remplace l'ancienne. Ménage cha
 - Vidéo de vente : le corps parle des erreurs et de leurs conséquences, l'offre (promo, réduction) seulement dans l'appel à l'action de fin.
 - 20/12/2026 · correction · Darwin donne une structure de script (ex. vidéo virale) et j'ai écrit ma propre version → suivre SA structure ligne par ligne (accroche n°1, coupable, ce qui le nourrit, « Voilà quoi faire », Numéro 1, 2, 3), proposer d'abord le sujet, ne pas ajouter de blocs.
 - 20/12/2026 · correction · trop prudent dans le ton → Darwin veut des scripts DIRECTS (impératifs, punch) : seuls les faits restent exacts, le ton ne s'adoucit pas.
+- 20/12/2026 · correction · accroche « pas X, pas Y » trop molle (pluie, froid) → les X doivent être des croyances que la cible a vraiment (aliments qu'on lui dit d'éviter), pour que le lien avec la suite se fasse.

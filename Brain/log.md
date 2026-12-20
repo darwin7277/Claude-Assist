@@ -25,3 +25,5 @@ statut: actif
 - 2026-12-20 · 2 scripts directs structure Darwin (kilos en trop, assiette occidentale).
 - 2026-12-20 · Script sommeil et douleur (Krause 2019, +126 % zone douleur après nuit blanche).
 - 2026-12-20 · Script sommeil et sucre (texte de Darwin, tel quel) + script sommeil et douleur.
+- 2026-12-20 · Script « le plus dangereux pour tes articulations » (structure vidéo cœur).
+- 2026-12-20 · Script format Important / Pas important pour les fêtes.
