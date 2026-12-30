@@ -17,7 +17,8 @@
 - Jamais `open`, `start` ni d'appli Mac : pour me montrer un fichier (PDF, page, image), envoie-le-moi dans le chat. Les questionnaires en page HTML : pose les questions avec des boutons à la place.
 - Chrome : `google-chrome` (déjà installé) au lieu du chemin `/Applications/...`, avec `--no-sandbox`.
 - Pas de trousseau Mac. Une clé API (ElevenLabs, autre) se range dans les réglages de l'environnement cloud (secret réseau), jamais dans le chat ni dans un fichier.
-- Pas installés ici : le Monteur (`supermonteur`), Super Studio la vitrine, SuperDA et les musiques. Si je les demande : dis-le en une ligne et propose ce qui marche (scripts, carrousel, slides, copy).
+- Le Monteur (`supermonteur`) est dans le dépôt depuis le 30/12/2026. En cloud, ses outils s'effacent à chaque session : avant un montage, lance `bash .claude/skills/supermonteur/scripts/setup.sh` (environ 3 min, doit dire SETUP OK) et crée `config.json` depuis `config.exemple.json` s'il manque.
+- Pas installés ici : Super Studio la vitrine, SuperDA et les musiques. Si je les demande : dis-le en une ligne et propose ce qui marche (scripts, carrousel, slides, copy).
 - Le Scripteur écrit les scripts. Transcrire un audio ou une vidéo marche ici : `pip install faster-whisper`, modèle `small` (environnement « Claude-Assist », huggingface autorisé), audio converti d'abord par ffmpeg en `-ac 1 -ar 16000 -f f32le` puis lu avec numpy (le décodage direct plante). 34 min d'audio = environ 6 min.
 
 ## Premier lancement
@@ -91,7 +92,7 @@ Guide pas à pas de chaque outil : `~/Documents/Brain/GUIDE.md` (ou dis « montr
 
 ### Contenu
 - `scripteur` : « écris-moi 3 scripts sur… », « transcris / traduis cette vidéo ».
-- `supermonteur` : pas installé en mode cloud (demande un Mac).
+- `supermonteur` : « monte cette vidéo » → reel 9:16 (coupes, sous-titres, titre). En cloud : relancer son setup à chaque session.
 - `carrousel` : « fais-moi un carrousel sur… ».
 - `publieur` : « programme ma semaine » → publication via Blotato, jamais sans mon OK ; réponses automatiques mot-clé → lead magnet.
 - `stratege-contenu` : « mes chiffres », « quoi poster ? ».
