@@ -20,7 +20,7 @@ Et numéro huit : les noix. Des oméga-3 version plante, dans une poignée.
 Aucun aliment ne fait de miracle seul : c'est toute ton assiette qui compte. Enregistre cette vidéo pour ta prochaine liste de courses.
 
 SCRIPT B · FATIGUE
-Les aliments 10 sur 10 que toute femme devrait avoir dans sa cuisine contre la fatigue.
+Les aliments 10 sur 10 à avoir dans ta cuisine si tu te réveilles fatiguée, même après 8 heures de sommeil.
 Numéro un : les lentilles. Du fer, et beaucoup de femmes en manquent, souvent à cause des règles.
 Numéro deux : un fruit riche en vitamine C, comme l'orange ou la goyave, avec tes lentilles. Il aide ton corps à absorber le fer des plantes.
 Numéro trois : les œufs. Des protéines dès le matin, pour un petit-déjeuner qui tient mieux.
