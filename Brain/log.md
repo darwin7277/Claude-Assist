@@ -27,3 +27,9 @@ statut: actif
 - 2026-12-20 · Script sommeil et sucre (texte de Darwin, tel quel) + script sommeil et douleur.
 - 2026-12-20 · Script « le plus dangereux pour tes articulations » (structure vidéo cœur).
 - 2026-12-20 · Script format Important / Pas important pour les fêtes.
+- 30/12/2026 · script produits en paquet : hook refait façon Kallaway (v3, 9/10)
+- 30/12/2026 · carte des sujets de contenu de Mireille (6 catégories, rotation 5 posts/sem, juge 9,1/10) : 06-Contenu/carte-sujets-coach-mireille.md
+- 30/12/2026 · script « le mauvais conseil → la journée en 3 temps » (Kallaway, juge 9/10)
+- 30/12/2026 · script 45 s « traitement incomplet → hypotoxique »
+- 30/12/2026 · 4 scripts couleurs, eau, sommeil, stress (juge 9/10)
+- 31/12/2026 · 2 scripts d'attraction liste (inflammation, fatigue), jugés 9 et 9,5/10 → 06-Contenu/scripts/2026-12-31-attraction-liste-inflammation-fatigue.md
