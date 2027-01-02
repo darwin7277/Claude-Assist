@@ -43,3 +43,4 @@ statut: actif
 - 02/01/2027 · script glycémie aliments africains + format n°10 (calvinmedical)
 - 02/01/2027 · script mythes sur l'arthrose → 06-Contenu/scripts/2027-01-02-mythes-arthrose.md
 - 02/01/2027 · format n°11 mythe/vrai (lien reel) ajouté
+- 02/01/2027 · 2e script arthrose oui ou non (incurable) → 06-Contenu/scripts/2027-01-02-mythes-arthrose-2-incurable.md
