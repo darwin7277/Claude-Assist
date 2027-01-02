@@ -40,3 +40,4 @@ statut: actif
 - 02/01/2027 · script repas 10 sur 10 (format athlète) → 06-Contenu/scripts/2027-01-02-attraction-repas-10-sur-10.md
 - 02/01/2027 · astuce power words du format 10/10 gravée (carnet scripteur + formats-empruntes)
 - 02/01/2027 · script attraction 5 aliments intestin + format n°9 + règle « sens et ressenti, pas mot à mot »
+- 02/01/2027 · script glycémie aliments africains + format n°10 (calvinmedical)
