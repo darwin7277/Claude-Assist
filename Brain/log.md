@@ -35,3 +35,4 @@ statut: actif
 - 31/12/2026 · 2 scripts d'attraction liste (inflammation, fatigue), jugés 9 et 9,5/10 → 06-Contenu/scripts/2026-12-31-attraction-liste-inflammation-fatigue.md
 - 31/12/2026 · script attraction anti-inflammatoire v2 (format 3 options par repas) → 06-Contenu/scripts/2026-12-31-attraction-antioxydants-3-options.md
 - 31/12/2026 · fiche des 8 formats viraux empruntés (texte d'origine + structure + notre script) → Brain/06-Contenu/formats-empruntes.md
+- 02/01/2027 · scripts liste 10/10 (inflammation, fatigue) réécrits ligne par ligne sur le modèle, jugés 9/10
