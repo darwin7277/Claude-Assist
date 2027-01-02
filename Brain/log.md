@@ -36,3 +36,6 @@ statut: actif
 - 31/12/2026 · script attraction anti-inflammatoire v2 (format 3 options par repas) → 06-Contenu/scripts/2026-12-31-attraction-antioxydants-3-options.md
 - 31/12/2026 · fiche des 8 formats viraux empruntés (texte d'origine + structure + notre script) → Brain/06-Contenu/formats-empruntes.md
 - 02/01/2027 · scripts liste 10/10 (inflammation, fatigue) réécrits ligne par ligne sur le modèle, jugés 9/10
+- 02/01/2027 · profil psychologique de la cliente (Pilière) tiré du podcast + import → 01-Projets/coach-mireille-avatar-psycho.md
+- 02/01/2027 · script repas 10 sur 10 (format athlète) → 06-Contenu/scripts/2027-01-02-attraction-repas-10-sur-10.md
+- 02/01/2027 · astuce power words du format 10/10 gravée (carnet scripteur + formats-empruntes)

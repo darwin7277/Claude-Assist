@@ -94,7 +94,8 @@ Règle : on copie la STRUCTURE, jamais le fond. Le fond vient de la carte des su
 > Vous pouvez faire l'essai ensemble.
 
 ## 7. « 10 sur 10 aliments que tout athlète devrait avoir »
-**Structure :** Les aliments 10 sur 10 que tout [cible] devrait avoir… → Numéro 1 à 8 : aliment + une raison courte reliée au but → lien en bio.
+**Astuce power words (Darwin, 02/01/2027) :** chaque ligne = un mot fort différent (« une excellente source », « la championne », « l'incontournable », « un trésor », « le duo parfait », « le … idéal ») + ce que ça fait pour la personne qui souffre (« qui aident à calmer l'inflammation », « pour garder des muscles forts autour de tes genoux »). Jamais juste le nom du nutriment : la viewer n'est pas nutritionniste.
+**Structure (corrigée par Darwin le 02/01/2027) :** « Les [X] 10/10 pour [situation positive voulue] » ou « pour [arrêter / réduire la situation négative actuelle] », et c'est tout. Pas de « que toute femme devrait avoir », pas de « si tu… ». Puis → Numéro 1 à 8 : aliment + une raison courte reliée au but → lien en bio.
 
 **Notre script :** `06-Contenu/scripts/2026-12-31-attraction-liste-inflammation-fatigue.md`
 
