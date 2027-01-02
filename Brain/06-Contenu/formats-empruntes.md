@@ -128,3 +128,9 @@ Règle : on copie la STRUCTURE, jamais le fond. Le fond vient de la carte des su
 **Original :** « Only diabetics get neuropathy. Myth. Neuropathy is your nerves hurting, and plenty of people who never had diabetes get it. Burning feet at night comes from the nerves. Truth. Burning feet at night is not normal, and very often it's neuropathy. Pills cure neuropathy. Myth. Pain pills only quiet the pain, actually quiets your brain. Nothing in them repairs the nerve. You can't exercise with neuropathy. Myth. Simple calf raises in a chair can calm the burning in your feet. Neuropathy always gets worse. Truth. If nobody treats it, that's why you treat it fast. It can be treated without surgery. I've been treating patients for over 26 years and they get better. Neuropathy is only in your feet. The same nerve damage can show up in your hands too. Follow me and I'll show you what to do. »
 **Structure :** ouverture « [Sujet] ? Oui ou non ? » → 6-7 croyances écrites comme elle les pense (courtes, comprises du 1er coup, pas évidentes) → « Mythe. » / « Vrai. » → une vraie petite phrase qui explique → l'autorité (vécu + nombre accompagné) après la croyance « vivre avec » → « Abonne-toi ».
 **Nos scripts :** 06-Contenu/scripts/2027-01-02-mythes-arthrose.md, 06-Contenu/scripts/2027-01-02-mythes-arthrose-2-incurable.md
+
+## 12. Deux colonnes : « LOSE WEIGHT / GAIN WEIGHT » (02/01/2027)
+**Source :** https://www.instagram.com/p/DaqKaxSSbFm/
+**À l'écran :** 2 étiquettes en haut (vert / rouge), la présentatrice pose chaque élément dans une colonne.
+**Structure :** élément → verdict de 2 mots = le nom de la colonne → une vraie petite phrase qui explique. Colonnes = ce que l'avatar subit / ce que vit celle qui va mieux (pas la perte de poids). **Ordre : jamais un élément suivi de son contraire** (canapé → marche), sinon la viewer devine la suite ; mélanger les couleurs.
+**Notre script :** 06-Contenu/scripts/2027-01-02-genoux-raides-souples.md
